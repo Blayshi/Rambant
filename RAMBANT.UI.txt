@@ -1,0 +1,197 @@
+{
+  "name": "RAMBANT Campus Shopper",
+  "type": "FRAME",
+  "children": [
+    {
+      "name": "Login Screen",
+      "type": "FRAME",
+      "width": 390,
+      "height": 844,
+      "children": [
+        {
+          "type": "TEXT",
+          "characters": "RAMBANT",
+          "fontSize": 32,
+          "x": 130,
+          "y": 120
+        },
+        {
+          "type": "RECTANGLE",
+          "width": 300,
+          "height": 50,
+          "x": 45,
+          "y": 250,
+          "cornerRadius": 12
+        },
+        {
+          "type": "TEXT",
+          "characters": "Email",
+          "x": 60,
+          "y": 265
+        },
+        {
+          "type": "RECTANGLE",
+          "width": 300,
+          "height": 50,
+          "x": 45,
+          "y": 320,
+          "cornerRadius": 12
+        },
+        {
+          "type": "TEXT",
+          "characters": "Password",
+          "x": 60,
+          "y": 335
+        },
+        {
+          "type": "RECTANGLE",
+          "width": 300,
+          "height": 50,
+          "x": 45,
+          "y": 400,
+          "cornerRadius": 12,
+          "fills": [{ "color": { "r": 0.04, "g": 0.52, "b": 1 } }]
+        },
+        {
+          "type": "TEXT",
+          "characters": "Login",
+          "x": 160,
+          "y": 415,
+          "fills": [{ "color": { "r": 1, "g": 1, "b": 1 } }]
+        }
+      ]
+    },
+
+    {
+      "name": "Home Screen",
+      "type": "FRAME",
+      "width": 390,
+      "height": 844,
+      "children": [
+        {
+          "type": "RECTANGLE",
+          "width": 340,
+          "height": 50,
+          "x": 25,
+          "y": 50,
+          "cornerRadius": 12
+        },
+        {
+          "type": "TEXT",
+          "characters": "Search...",
+          "x": 40,
+          "y": 65
+        },
+        {
+          "type": "TEXT",
+          "characters": "Categories",
+          "x": 25,
+          "y": 130,
+          "fontSize": 20
+        },
+        {
+          "type": "RECTANGLE",
+          "width": 150,
+          "height": 100,
+          "x": 25,
+          "y": 170,
+          "cornerRadius": 16
+        },
+        {
+          "type": "TEXT",
+          "characters": "Fashion",
+          "x": 70,
+          "y": 210
+        },
+        {
+          "type": "RECTANGLE",
+          "width": 150,
+          "height": 100,
+          "x": 215,
+          "y": 170,
+          "cornerRadius": 16
+        },
+        {
+          "type": "TEXT",
+          "characters": "Tech",
+          "x": 270,
+          "y": 210
+        }
+      ]
+    },
+
+    {
+      "name": "Request Screen",
+      "type": "FRAME",
+      "width": 390,
+      "height": 844,
+      "children": [
+        {
+          "type": "TEXT",
+          "characters": "Request Item",
+          "fontSize": 24,
+          "x": 120,
+          "y": 80
+        },
+        {
+          "type": "RECTANGLE",
+          "width": 320,
+          "height": 120,
+          "x": 35,
+          "y": 150,
+          "cornerRadius": 12
+        },
+        {
+          "type": "TEXT",
+          "characters": "Describe what you need...",
+          "x": 50,
+          "y": 170
+        },
+        {
+          "type": "RECTANGLE",
+          "width": 320,
+          "height": 50,
+          "x": 35,
+          "y": 300,
+          "cornerRadius": 12
+        },
+        {
+          "type": "TEXT",
+          "characters": "Budget",
+          "x": 50,
+          "y": 315
+        },
+        {
+          "type": "RECTANGLE",
+          "width": 320,
+          "height": 50,
+          "x": 35,
+          "y": 370,
+          "cornerRadius": 12
+        },
+        {
+          "type": "TEXT",
+          "characters": "Location",
+          "x": 50,
+          "y": 385
+        },
+        {
+          "type": "RECTANGLE",
+          "width": 320,
+          "height": 55,
+          "x": 35,
+          "y": 450,
+          "cornerRadius": 12,
+          "fills": [{ "color": { "r": 0.04, "g": 0.52, "b": 1 } }]
+        },
+        {
+          "type": "TEXT",
+          "characters": "Submit Request",
+          "x": 120,
+          "y": 470,
+          "fills": [{ "color": { "r": 1, "g": 1, "b": 1 } }]
+        }
+      ]
+    }
+  ]
+}

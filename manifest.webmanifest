@@ -1,0 +1,19 @@
+{
+  "name": "Rambant Shop",
+  "short_name": "Rambant",
+  "description": "Online shopping app with cart, wishlist, checkout, orders, and admin inventory tools.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f7fafc",
+  "theme_color": "#0f6bff",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
